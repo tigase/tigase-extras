@@ -1,0 +1,12 @@
+= Tigase Server Extras - LDAP Server
+:author: Tigase Team
+:email: team@tigase.net
+:toc:
+:numbered:
+
+include::text/Overview.asciidoc[leveloffset=+2]
+include::text/Supported_features.asciidoc[leveloffset=+2]
+include::text/Schema.asciidoc[leveloffset=+2]
+include::text/Configuration.asciidoc[leveloffset=+2]
+include::text/Examples.asciidoc[leveloffset=+2]
+

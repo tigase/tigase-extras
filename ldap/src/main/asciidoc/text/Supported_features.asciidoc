@@ -1,5 +1,8 @@
-Supported features
-==================
+= Supported features
+:author: Tigase Team
+:email: team@tigase.net
+:toc:
+:numbered:
 
 As this is just a basic implementation of LDAP server features and it doesn't support all LDAP feature but only those required for other services to use Tigase XMPP Server for authentication.
 
